@@ -10,4 +10,4 @@
 <a href="https://github.com/umedatam/webfont_notoserif/webfont_sample_weight2.html">デモページ</a>
 <br>
 <br>
-<a href="#">→元の記事へ戻る</a>
+　　　<a href="#">→元の記事へ戻る</a>
